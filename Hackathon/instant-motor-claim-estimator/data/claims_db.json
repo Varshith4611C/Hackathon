@@ -1179,5 +1179,494 @@
     "final_cost": 20000.0,
     "fraud_score": 30,
     "approval_status": "AUTO_APPROVED"
+  },
+  "69fbb6a1": {
+    "claim_id": "69fbb6a1",
+    "user_id": "user123",
+    "policy_number": "POL123456",
+    "timestamp": "2026-02-28T06:18:57.265234",
+    "image_hash": "bb589bcb8068dab8",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9410274028778076,
+        "bbox": [
+          178.1663818359375,
+          115.50387573242188,
+          482.1657409667969,
+          447.8981628417969
+        ],
+        "damage_area_percentage": 16.94
+      },
+      {
+        "damage_type": "dent",
+        "severity": "moderate",
+        "confidence": 0.8313680291175842,
+        "bbox": [
+          57.49702072143555,
+          207.8904571533203,
+          174.89813232421875,
+          455.739013671875
+        ],
+        "damage_area_percentage": 4.88
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7920578718185425,
+        "bbox": [
+          667.1643676757812,
+          284.30780029296875,
+          844.9235229492188,
+          377.064208984375
+        ],
+        "damage_area_percentage": 2.76
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "minor",
+        "confidence": 0.38982948660850525,
+        "bbox": [
+          848.2326049804688,
+          299.4427795410156,
+          880.4561157226562,
+          356.50994873046875
+        ],
+        "damage_area_percentage": 0.31
+      }
+    ],
+    "final_cost": 42158.15,
+    "fraud_score": 30,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "4ae88bee": {
+    "claim_id": "4ae88bee",
+    "user_id": "user123",
+    "policy_number": "POL123456",
+    "timestamp": "2026-02-28T06:23:27.192612",
+    "image_hash": "bb589bcb8068dab8",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9410274028778076,
+        "bbox": [
+          178.1663818359375,
+          115.50387573242188,
+          482.1657409667969,
+          447.8981628417969
+        ],
+        "damage_area_percentage": 16.94
+      },
+      {
+        "damage_type": "dent",
+        "severity": "moderate",
+        "confidence": 0.8313680291175842,
+        "bbox": [
+          57.49702072143555,
+          207.8904571533203,
+          174.89813232421875,
+          455.739013671875
+        ],
+        "damage_area_percentage": 4.88
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7920578718185425,
+        "bbox": [
+          667.1643676757812,
+          284.30780029296875,
+          844.9235229492188,
+          377.064208984375
+        ],
+        "damage_area_percentage": 2.76
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "minor",
+        "confidence": 0.38982948660850525,
+        "bbox": [
+          848.2326049804688,
+          299.4427795410156,
+          880.4561157226562,
+          356.50994873046875
+        ],
+        "damage_area_percentage": 0.31
+      }
+    ],
+    "final_cost": 42158.15,
+    "fraud_score": 70,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "a8fa02fc": {
+    "claim_id": "a8fa02fc",
+    "user_id": "USER6265",
+    "policy_number": "POL983622",
+    "timestamp": "2026-02-28T06:24:43.646687",
+    "image_hash": "97e8682fda944b89",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9291939735412598,
+        "bbox": [
+          223.01055908203125,
+          132.1669921875,
+          310.07635498046875,
+          213.84841918945312
+        ],
+        "damage_area_percentage": 8.44
+      }
+    ],
+    "final_cost": 32000.0,
+    "fraud_score": 20,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "447cae82": {
+    "claim_id": "447cae82",
+    "user_id": "USER7195",
+    "policy_number": "POL364969",
+    "timestamp": "2026-02-28T06:25:19.512461",
+    "image_hash": "83cf6b360d65d885",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9275089502334595,
+        "bbox": [
+          117.58055877685547,
+          40.0919075012207,
+          281.0202331542969,
+          185.5520477294922
+        ],
+        "damage_area_percentage": 29.64
+      }
+    ],
+    "final_cost": 32000.0,
+    "fraud_score": 20,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "de70eb02": {
+    "claim_id": "de70eb02",
+    "user_id": "USER6248",
+    "policy_number": "POL296008",
+    "timestamp": "2026-02-28T06:26:19.508053",
+    "image_hash": "acc1a6bd33a274a9",
+    "damages": [
+      {
+        "damage_type": "scratch",
+        "severity": "severe",
+        "confidence": 0.8886088728904724,
+        "bbox": [
+          0.23321112990379333,
+          75.56478881835938,
+          263.6583251953125,
+          303.4799499511719
+        ],
+        "damage_area_percentage": 54.6
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7973924279212952,
+        "bbox": [
+          232.24354553222656,
+          63.9813117980957,
+          320.28863525390625,
+          112.86064910888672
+        ],
+        "damage_area_percentage": 3.91
+      }
+    ],
+    "final_cost": 17850.0,
+    "fraud_score": 20,
+    "approval_status": "AUTO_APPROVED"
+  },
+  "2bbe03eb": {
+    "claim_id": "2bbe03eb",
+    "user_id": "user123",
+    "policy_number": "POL123456",
+    "timestamp": "2026-02-28T06:32:49.894753",
+    "image_hash": "bb589bcb8068dab8",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9410274028778076,
+        "bbox": [
+          178.1663818359375,
+          115.50387573242188,
+          482.1657409667969,
+          447.8981628417969
+        ],
+        "damage_area_percentage": 16.94
+      },
+      {
+        "damage_type": "dent",
+        "severity": "moderate",
+        "confidence": 0.8313680291175842,
+        "bbox": [
+          57.49702072143555,
+          207.8904571533203,
+          174.89813232421875,
+          455.739013671875
+        ],
+        "damage_area_percentage": 4.88
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7920578718185425,
+        "bbox": [
+          667.1643676757812,
+          284.30780029296875,
+          844.9235229492188,
+          377.064208984375
+        ],
+        "damage_area_percentage": 2.76
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "minor",
+        "confidence": 0.38982948660850525,
+        "bbox": [
+          848.2326049804688,
+          299.4427795410156,
+          880.4561157226562,
+          356.50994873046875
+        ],
+        "damage_area_percentage": 0.31
+      }
+    ],
+    "final_cost": 42158.15,
+    "fraud_score": 70,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "ef74adfc": {
+    "claim_id": "ef74adfc",
+    "user_id": "user123",
+    "policy_number": "POL123456",
+    "timestamp": "2026-02-28T06:39:10.463340",
+    "image_hash": "bb589bcb8068dab8",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9410274028778076,
+        "bbox": [
+          178.1663818359375,
+          115.50387573242188,
+          482.1657409667969,
+          447.8981628417969
+        ],
+        "damage_area_percentage": 16.94,
+        "repairability": "replaceable",
+        "repair_action": "Replace Dent"
+      },
+      {
+        "damage_type": "dent",
+        "severity": "moderate",
+        "confidence": 0.8313680291175842,
+        "bbox": [
+          57.49702072143555,
+          207.8904571533203,
+          174.89813232421875,
+          455.739013671875
+        ],
+        "damage_area_percentage": 4.88,
+        "repairability": "repairable",
+        "repair_action": "Repair Dent"
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7920578718185425,
+        "bbox": [
+          667.1643676757812,
+          284.30780029296875,
+          844.9235229492188,
+          377.064208984375
+        ],
+        "damage_area_percentage": 2.76,
+        "repairability": "repairable",
+        "repair_action": "Repair Scratch"
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "minor",
+        "confidence": 0.38982948660850525,
+        "bbox": [
+          848.2326049804688,
+          299.4427795410156,
+          880.4561157226562,
+          356.50994873046875
+        ],
+        "damage_area_percentage": 0.31,
+        "repairability": "repairable",
+        "repair_action": "Repair Scratch"
+      }
+    ],
+    "final_cost": 94045.11,
+    "fraud_score": 70,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "05d6f061": {
+    "claim_id": "05d6f061",
+    "user_id": "USER5576",
+    "policy_number": "POL311168",
+    "timestamp": "2026-02-28T06:43:23.743130",
+    "image_hash": "ad98a4233eae7583",
+    "damages": [
+      {
+        "damage_type": "scratch",
+        "severity": "severe",
+        "confidence": 0.939361572265625,
+        "bbox": [
+          0.0,
+          47.97699737548828,
+          306.9996643066406,
+          260.6884765625
+        ],
+        "damage_area_percentage": 63.98,
+        "repairability": "replaceable",
+        "repair_action": "Replace Scratch"
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7378072738647461,
+        "bbox": [
+          278.2309875488281,
+          53.49673843383789,
+          353.37030029296875,
+          97.109619140625
+        ],
+        "damage_area_percentage": 3.21,
+        "repairability": "repairable",
+        "repair_action": "Repair Scratch"
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "minor",
+        "confidence": 0.35053080320358276,
+        "bbox": [
+          348.1407165527344,
+          40.957244873046875,
+          378.0,
+          77.60758972167969
+        ],
+        "damage_area_percentage": 1.07,
+        "repairability": "repairable",
+        "repair_action": "Repair Scratch"
+      }
+    ],
+    "final_cost": 14000.0,
+    "fraud_score": 20,
+    "approval_status": "AUTO_APPROVED"
+  },
+  "6b99fcf6": {
+    "claim_id": "6b99fcf6",
+    "user_id": "user123",
+    "policy_number": "POL123456",
+    "timestamp": "2026-02-28T06:46:09.746696",
+    "image_hash": "bb589bcb8068dab8",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9410274028778076,
+        "bbox": [
+          178.1663818359375,
+          115.50387573242188,
+          482.1657409667969,
+          447.8981628417969
+        ],
+        "damage_area_percentage": 16.94,
+        "repairability": "replaceable",
+        "repair_action": "Replace Dent"
+      },
+      {
+        "damage_type": "dent",
+        "severity": "moderate",
+        "confidence": 0.8313680291175842,
+        "bbox": [
+          57.49702072143555,
+          207.8904571533203,
+          174.89813232421875,
+          455.739013671875
+        ],
+        "damage_area_percentage": 4.88,
+        "repairability": "repairable",
+        "repair_action": "Repair Dent"
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "moderate",
+        "confidence": 0.7920578718185425,
+        "bbox": [
+          667.1643676757812,
+          284.30780029296875,
+          844.9235229492188,
+          377.064208984375
+        ],
+        "damage_area_percentage": 2.76,
+        "repairability": "repairable",
+        "repair_action": "Repair Scratch"
+      },
+      {
+        "damage_type": "scratch",
+        "severity": "minor",
+        "confidence": 0.38982948660850525,
+        "bbox": [
+          848.2326049804688,
+          299.4427795410156,
+          880.4561157226562,
+          356.50994873046875
+        ],
+        "damage_area_percentage": 0.31,
+        "repairability": "repairable",
+        "repair_action": "Repair Scratch"
+      }
+    ],
+    "final_cost": 29507.14,
+    "fraud_score": 70,
+    "approval_status": "MANUAL_REVIEW"
+  },
+  "08ca2e46": {
+    "claim_id": "08ca2e46",
+    "user_id": "USER5889",
+    "policy_number": "POL703904",
+    "timestamp": "2026-02-28T06:49:20.923938",
+    "image_hash": "f919094963671e3e",
+    "damages": [],
+    "final_cost": 0.0,
+    "fraud_score": 20,
+    "approval_status": "AUTO_APPROVED"
+  },
+  "bbb71e70": {
+    "claim_id": "bbb71e70",
+    "user_id": "USER4990",
+    "policy_number": "POL479965",
+    "timestamp": "2026-02-28T06:49:44.984243",
+    "image_hash": "97e8682fda944b89",
+    "damages": [
+      {
+        "damage_type": "dent",
+        "severity": "severe",
+        "confidence": 0.9291939735412598,
+        "bbox": [
+          223.01055908203125,
+          132.1669921875,
+          310.07635498046875,
+          213.84841918945312
+        ],
+        "damage_area_percentage": 8.44
+      }
+    ],
+    "final_cost": 10000.0,
+    "fraud_score": 20,
+    "approval_status": "AUTO_APPROVED"
   }
 }

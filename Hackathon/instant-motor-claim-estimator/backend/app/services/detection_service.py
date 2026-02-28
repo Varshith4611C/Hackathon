@@ -5,13 +5,6 @@ from ultralytics import YOLO
 from typing import List, Tuple
 import base64
 
-import torch
-original_load = torch.load
-def patched_load(*args, **kwargs):
-    kwargs['weights_only'] = False
-    return original_load(*args, **kwargs)
-torch.load = patched_load
-
 from ..models.schemas import DamageDetection, SeverityLevel, DamageType
 from ..utils.image_utils import decode_base64_image, calculate_damage_area
 
@@ -77,14 +70,10 @@ class DetectionService:
         mapping = {
             'dent': DamageType.DENT,
             'scratch': DamageType.SCRATCH,
-            'bumper': DamageType.BUMPER,
-            'headlight': DamageType.HEADLIGHT,
-            'door': DamageType.DOOR,
-            'windshield': DamageType.WINDSHIELD,
-            'hood': DamageType.HOOD,
-            'taillight': DamageType.TAILLIGHT,
-            'fender': DamageType.FENDER,
-            'mirror': DamageType.MIRROR
+            'crack': DamageType.CRACK,
+            'shattered_glass': DamageType.SHATTERED_GLASS,
+            'broken_lamp': DamageType.BROKEN_LAMP,
+            'flat_tire': DamageType.FLAT_TIRE,
         }
         return mapping.get(class_name.lower(), DamageType.DENT)
     

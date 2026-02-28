@@ -12,14 +12,10 @@ class SeverityLevel(str, Enum):
 class DamageType(str, Enum):
     DENT = "dent"
     SCRATCH = "scratch"
-    BUMPER = "bumper"
-    HEADLIGHT = "headlight"
-    DOOR = "door"
-    WINDSHIELD = "windshield"
-    HOOD = "hood"
-    TAILLIGHT = "taillight"
-    FENDER = "fender"
-    MIRROR = "mirror"
+    CRACK = "crack"
+    SHATTERED_GLASS = "shattered_glass"
+    BROKEN_LAMP = "broken_lamp"
+    FLAT_TIRE = "flat_tire"
 
 class DamageDetection(BaseModel):
     damage_type: DamageType

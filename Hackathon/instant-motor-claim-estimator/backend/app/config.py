@@ -6,8 +6,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 class Config(BaseSettings):
-    # Model paths
-    MODEL_PATH: str = os.getenv("MODEL_PATH", "models/yolov8n.pt")
+    # Model paths — use absolute path so it works regardless of server cwd
+    _backend_dir: str = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    MODEL_PATH: str = os.getenv("MODEL_PATH", os.path.join(_backend_dir, "models", "trained.pt"))
     
     # Fraud detection thresholds
     DUPLICATE_IMAGE_THRESHOLD: int = 90  # Perceptual hash similarity %
@@ -16,14 +17,12 @@ class Config(BaseSettings):
     
     # Cost factors
     BASE_COST_MAPPING: dict = {
-        "bumper": 8000,
-        "headlight": 5000,
-        "door": 12000,
-        "windshield": 10000,
-        "hood": 9000,
-        "taillight": 4500,
-        "fender": 7000,
-        "mirror": 3000
+        "dent": 2500,
+        "scratch": 1000,
+        "crack": 2500,
+        "shattered_glass": 5000,
+        "broken_lamp": 5000,
+        "flat_tire": 1000,
     }
     
     SEVERITY_MULTIPLIERS: dict = {

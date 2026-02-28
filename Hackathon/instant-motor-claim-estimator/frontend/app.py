@@ -384,9 +384,15 @@ with tab1:
                 detect_all_parts = st.checkbox("Detect all vehicle parts", value=True)
                 sensitivity = st.slider("Detection Sensitivity", min_value=0.5, max_value=1.5, value=1.0, step=0.1)
             
-            # Convert to base64
+            # Convert to base64 — preserve PNG, convert everything else to JPEG
             buffered = io.BytesIO()
-            image.save(buffered, format="JPEG", quality=95)
+            upload_ext = uploaded_file.name.rsplit(".", 1)[-1].lower()
+            if upload_ext == "png":
+                img_to_save = image.convert("RGBA") if image.mode in ("P", "LA") else image
+                img_to_save.save(buffered, format="PNG")
+            else:
+                img_to_save = image.convert("RGB") if image.mode in ("RGBA", "P", "LA") else image
+                img_to_save.save(buffered, format="JPEG", quality=95)
             img_base64 = base64.b64encode(buffered.getvalue()).decode()
             
             # Assessment button with progress
@@ -518,14 +524,12 @@ with tab1:
             
             with st.expander("🎯 Supported Damage Types"):
                 st.markdown("""
-                - Bumper damage
-                - Door dents
-                - Headlight cracks
-                - Windshield damage
-                - Body scratches
-                - Fender damage
-                - Hood damage
-                - Trunk damage
+                - Dents
+                - Scratches
+                - Cracks
+                - Shattered glass
+                - Broken lamps / headlights
+                - Flat tires
                 """)
 
     # --- FULL WIDTH DETAILED ANALYSIS ---

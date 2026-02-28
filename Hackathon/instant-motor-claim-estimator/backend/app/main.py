@@ -1,4 +1,13 @@
 # main.py
+# PyTorch 2.6+ changed weights_only default to True, which blocks
+# loading YOLO11 model classes. Override the default safely.
+import torch as _torch
+_orig_load = _torch.load
+def _patched_load(f, *args, **kwargs):
+    kwargs.setdefault("weights_only", False)
+    return _orig_load(f, *args, **kwargs)
+_torch.load = _patched_load
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from .api.endpoints import router

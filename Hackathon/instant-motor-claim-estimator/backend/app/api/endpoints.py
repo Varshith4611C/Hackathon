@@ -4,8 +4,12 @@ from fastapi.responses import JSONResponse
 import base64
 import uuid
 import time
+import logging
+import traceback
 from typing import Dict
 import numpy as np
+
+logger = logging.getLogger(__name__)
 
 from ..models.schemas import ClaimRequest, ClaimResponse
 from ..services.detection_service import DetectionService
@@ -83,6 +87,8 @@ async def assess_claim(request: ClaimRequest):
         return response
         
     except Exception as e:
+        logger.error(f"assess_claim failed: {e}")
+        logger.error(traceback.format_exc())
         raise HTTPException(status_code=500, detail=str(e))
 
 @router.post("/upload-image")
